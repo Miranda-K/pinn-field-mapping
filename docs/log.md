@@ -1,6 +1,9 @@
 # Lab log
 
 Control K + V to view preview (VS code)
+## 2026-12-1: Magnetometer and magnets arrived
+- Worked on visual dissection of noise model, and what the noise model must do: creates random error for simulation, so that fake readings awre wrong in same way real readings will be. 
+- 2 kinds of error: Chip jitter 
 
 
 ## 2026-11-20: Planning the hardware, gantry is now a real goal
