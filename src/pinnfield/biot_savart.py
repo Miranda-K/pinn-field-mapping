@@ -4,6 +4,7 @@ Geometry: one loop of radius R in the xy-plane, centred on the origin, with
 its axis along z. Current flows counter-clockwise seen from +z, so by the
 right-hand rule B points in +z at the centre.
 """
+#takes in 2 main parameters: Radius & Current --> returns numbers given formula: dB = (μ0 / 4π) * (I * dl * sin(θ)) / r^2 
 
 import numpy as np
 

@@ -7,7 +7,7 @@ from pinnfield.biot_savart import MU_0, loop_field, loop_field_on_axis
 RADIUS_M = 0.05
 CURRENT_A = 1.0
 # A 1000-piece polygon is off by ~1e-5 relative, so 5e-5 leaves margin.
-RTOL = 5e-5
+RTOL = 5e-5 
 
 
 def on_axis_points(z_m: np.ndarray) -> np.ndarray:
