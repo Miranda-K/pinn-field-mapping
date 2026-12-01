@@ -1,10 +1,13 @@
 # Lab log
 
 Control K + V to view preview (VS code)
-## 2026-12-1: Magnetometer and magnets arrived
-- Worked on visual dissection of noise model, and what the noise model must do: creates random error for simulation, so that fake readings awre wrong in same way real readings will be. 
-- 2 kinds of error: Chip jitter 
 
+## 2026-12-1: What the noise model has to do & hardware parts arrived
+- Worked on visual dissection of noise model, and what the noise model must do: creates random error for simulation, so that fake readings awre wrong in same way real readings will be. 
+- 2 kinds of error: Chip jitter (reading wobbles even when probe doesn't move), Position error (probe isn't in precise position).
+- Position error has to go in before computing the field, not added on after. Its size depends on how steep the field is, so it's huge near the coil and tiny far away.
+- In the explorer, 1 mm off near my coil ≈ 13 µT vs a 1 µT placeholder for sensor noise. Placement might matter more than the sensor. (Explorer estimate, not from my code yet.)
+- Also, Magnetometer arrived!
 
 ## 2026-11-20: Planning the hardware, gantry is now a real goal
  
