@@ -2,6 +2,9 @@
 
 Control K + V to view preview (VS code)
 
+## 2026-12-3: Understanding electrical components
+https://www.falstad.com/circuit/ 
+
 ## 2026-12-1: What the noise model has to do & hardware parts arrived
 - Worked on visual dissection of noise model, and what the noise model must do: creates random error for simulation, so that fake readings awre wrong in same way real readings will be. 
 - 2 kinds of error: Chip jitter (reading wobbles even when probe doesn't move), Position error (probe isn't in precise position).
