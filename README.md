@@ -1,6 +1,6 @@
 ![Banner](docs/img/banner.png)
 
-![Planned Setup](docs/img/cover-render.png)
+![Planned Setup](docs/img/cover-render-v2.png)
 
 > **Status: Stage 1 (simulation) in progress.** Nothing below has been measured yet. Every result marked **TBD** will be filled in from real runs, with the config and seed that produced it.
 
