@@ -2,6 +2,15 @@
 
 Control K + V to view preview (VS code)
 
+## 2026-12-05: Designed the rig board & ordered parts
+ 
+Picked the ESP32 (Seeed XIAO ESP32-S3), planned a "rig controller" board around it, and ordered everything in one DigiKey.ca order (about C$102 + HST, free shipping over C$100).
+ 
+- The board holds the coil current steady (op-amp + MOSFET + 1 Ω sense resistor), flips it ±I with a relay, and logs the real current with an INA219. Used a relay instead of an H-bridge because small H-bridge chips need their ground pin straight to ground, which is exactly where the sense resistor has to go.
+- Dropped the second "reference" sensor. The +I and −I readings are only seconds apart, so the flip already cancels background drift. Bought a spare MLX90393 instead in case one dies.
+- Coil gets its own power from a USB-C phone charger (laptop USB only gives ~0.5 A, coil alone wants ~0.5 A). Board sits ~30 cm from the sensor on a 40 cm cable, since any field from coil current on the board flips with ±I and the subtraction can't remove it.
+Next: get magnet wire, finish Stage 1 sim, first sensor test with my Arduino kit's breadboard after Dec 15.
+ 
 ## 2026-12-3: Understanding electrical components
 https://www.falstad.com/circuit/ 
 
