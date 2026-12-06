@@ -20,5 +20,9 @@ secrets.*
 .DS_Store
 .vscode/
 
+*.lck
+*-backups/
+fp-info-cache
+
 # Claude Code instructions (local only)
 CLAUDE.md
