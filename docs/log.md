@@ -2,17 +2,15 @@
 
 Control K + V to view preview (VS code)
 
-## 2026-12-16: First circuit, soldering header pins & first sensor test
+## 2026-12-16: First circuit, soldering & first sensor test
 
-Built the first test circuit: XIAO ESP32-S3 on the breadboard, MLX90393 breakout wired to it with 4 jumper wires (VIN→3V3, GND→GND, SDA→D4, SCL→D5). The XIAO has no STEMMA QT port, so the QT cable can't plug in directly, and I used jumpers to the header pins instead.
+Built the first test circuit on the breadboard: XIAO ESP32-S3 + MLX90393 breakout, wired with jumpers (VIN→3V3, GND→GND, SDA→D4, SCL→D5). The XIAO has no STEMMA QT port, so I used the header pins.
 
-- First time soldering header pins onto the sensor and the XIAO. Hardest part: the solder only sticks if the pin and pad are hot enough to melt it themselves. Touching solder to the iron tip just makes it ball up. You have to wait for the iron to fully heat up, hold the tip on the pin and pad together for a few seconds, then feed the solder in. Keeping the tip clean and coated with solder helps the heat get in. Flux is optional (the solder has flux inside).
-- Snapped one header pin too short. Only VIN, GND, SCL and SDA are needed, so the other pins (3Vo, INT, …) can be short.
-- Set up Arduino IDE for the XIAO: ESP32 board package, board "XIAO_ESP32S3", USB CDC On Boot = Enabled, Adafruit MLX90393 library. First upload failed with "no upload port provided" until I picked the COM port. "Hard resetting via RTS pin..." at the end means it worked, and the output shows up in Serial Monitor (115200).
-- Sensor's green power light turns on, but the code still says **"Sensor not found"**, and the I²C scanner sketch hasn't found it yet. Power is fine, so the problem is the data wires (SDA/SCL): wrong pin, swapped, or a bad solder joint.
-- Also designed a laser-cut test jig (PR #3) that holds the sensor at a fixed spot with magnet holes at 25–120 mm, to check the readings against the dipole formula once it works.
+- First time soldering header pins. The iron has to fully heat up, and the pin and pad need to be hot before the solder will melt onto them. Solder touched to the tip just balls up.
+- Set up Arduino IDE (ESP32 board package, XIAO_ESP32S3, Adafruit MLX90393 library) and uploaded the test code. Output shows in Serial Monitor at 115200.
+- Sensor's power light is on and the wiring is correct, but it still says **"Sensor not found"**.
 
-Next: move the wires so they're on VIN/GND/SCL/SDA on the sensor and D4/D5 on the XIAO, check the joints with the multimeter's continuity beep, run the I²C scanner again, then update the code.
+Next: update the code and keep debugging.
 
 ## 2026-12-05: Designed the rig board & ordered parts
  
