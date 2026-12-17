@@ -8,7 +8,7 @@ Built the first test circuit on the breadboard: XIAO ESP32-S3 + MLX90393 breakou
  
 - First time soldering header pins. The iron has to fully heat up, and the pin and pad need to be hot before the solder will melt onto them. Solder touched to the tip just balls up.
 - Set up Arduino IDE (ESP32 board package, XIAO_ESP32S3, Adafruit MLX90393 library) and uploaded the test code. Output shows in Serial Monitor at 115200.
-- Sensor's power light is on and the wiring is correct, but it still says **"Sensor not found"**.
+- Sensor's power light is on and the wiring is correct, but it still says "Sensor not found".
  
 Next: update the code and keep debugging.
  
