@@ -1,3 +1,6 @@
+// I2C scanner: wiring check for the XIAO ESP32-S3.
+// Lists every I2C address that answers, every 2 s, at 115200 baud.
+// Expected: 0x0C = MLX90393 (Adafruit 4022 default), 0x40 = INA219 (default).
 #include <Wire.h>
 
 void setup() {

@@ -134,7 +134,8 @@ pinn-field-mapping/
 ├── notebooks/                # exploration only; results come from scripts
 ├── tests/                    # e.g. Biot-Savart vs. analytic on-axis field
 ├── results/figures/          # final plots (committed)
-├── firmware/                 # microcontroller sensor code (Stage 2)
+├── firmware/                 # microcontroller sensor code (Stage 2), one folder per sketch
+│   └── i2c_scanner/          #   wiring check: lists I2C devices on the bus
 ├── hardware/                 # parts list, diagrams, template CAD, wiring, calibration notes
 └── docs/
     ├── PRD.md                # project plan

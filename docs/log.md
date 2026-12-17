@@ -2,6 +2,17 @@
 
 Control K + V to view preview (VS code)
 
+## 2026-12-16: First circuit, soldering header pins & first sensor test
+ 
+Built the first test circuit on the breadboard: XIAO ESP32-S3 + MLX90393 breakout, wired with jumpers (VIN→3V3, GND→GND, SDA→D4, SCL→D5). The XIAO has no STEMMA QT port, so I used the header pins.
+ 
+- First time soldering header pins. The iron has to fully heat up, and the pin and pad need to be hot before the solder will melt onto them. Solder touched to the tip just balls up.
+- Set up Arduino IDE (ESP32 board package, XIAO_ESP32S3, Adafruit MLX90393 library) and uploaded the test code. Output shows in Serial Monitor at 115200.
+- Sensor's power light is on and the wiring is correct, but it still says **"Sensor not found"**.
+ 
+Next: update the code and keep debugging.
+ 
+
 ## 2026-12-05: Designed the rig board & ordered parts
  
 Picked the ESP32 (Seeed XIAO ESP32-S3), planned a "rig controller" board around it, and ordered everything in one DigiKey.ca order (about C$102 + HST, free shipping over C$100).
