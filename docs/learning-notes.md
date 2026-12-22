@@ -4,6 +4,24 @@ Newest at top.
 
 ---
 
+## I²C: how it works + debugging it (2026-12-22)
+
+- **I²C** = 2 wires shared by many chips: **SDA** (data bits) + **SCL** (clock: each tick = "read the next bit")
+  - XIAO is the **boss**: starts every conversation by sending an **address** (like a phone number)
+  - Only the chip with that address answers → many devices can share the same 2 wires (MLX90393 + INA219 later)
+- Both wires **rest at 1 (3.3 V)** thanks to **pull-up resistors** on the sensor board (~10 kΩ each)
+  - Chips talk by pulling a wire **down to 0** for an instant
+  - If a wire is stuck at 0, nothing can talk → the XIAO waits, then gives up (**timeout**)
+- `Wire.endTransmission()` error codes: **0** = found, **2** = no answer at that address, **5** = timeout (a line stuck low)
+- **My bug was:**
+  - SCL on **D5** idled at **0** with both sensors and a new wire → D5 held low on this XIAO/breadboard → code 5
+  - Moved SCL to **D3** → both lines rest at 1 → `Wire.begin(5, 4)` (SDA = GPIO5 = D4, SCL = GPIO4 = D3)
+  - Then code 2 at 0x0C → full scan found the sensor at **0x18**. The MLX90393 can be either, depending on chip version → `begin_I2C(0x18)`
+- **Multimeter lessons:**
+  - Continuity: a real connection is **under 1 Ω**. **MΩ / OL = not connected**
+  - D4 ↔ D5 ≈ 19 kΩ is normal → that's the 2 pull-ups in series via VIN, not a short
+  - Diode mode shows ~0.3–0.7 between pins → the chip's protection diodes, also normal
+  - Auto-range jumps around → wait ~2 s and read the **number + unit** together
 
 ## Rig block diagram: what the arrows mean (2026-11-20)
  
