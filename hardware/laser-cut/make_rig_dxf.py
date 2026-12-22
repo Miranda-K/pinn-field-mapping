@@ -34,7 +34,8 @@ KERF = 0.15             # laser kerf width; cut paths move out/in by KERF/2
 PLATE = 150.0           # square plate size (top, locator, base)
 PLATE_R = 4.0           # plate corner radius
 CORNER_HOLE_INSET = 8.0
-M3_CLEAR = 3.4          # clearance hole for M3 nylon/brass screw or rod
+M3_CLEAR = 3.4          # clearance hole for the M3 screw that aligns the bobbin
+M4_CLEAR = 4.5          # corner clearance hole for M4 nylon/brass screw or rod
 
 GRID_N = 11             # 11 x 11 = 121 points, centre hole sits on the coil axis
 PITCH = 10.0
@@ -108,7 +109,7 @@ def corner_holes(part):
     c = PLATE / 2 - CORNER_HOLE_INSET
     for sx in (-1, 1):
         for sy in (-1, 1):
-            hole(part, sx * c, sy * c, M3_CLEAR)
+            hole(part, sx * c, sy * c, M4_CLEAR)
 
 
 # ------------------------------------------------------------------- parts
@@ -167,7 +168,7 @@ def base_plate():
 def post():
     p = Part("Spacer post")
     rrect(p, 0, 0, POST, POST, 2.0)
-    hole(p, 0, 0, M3_CLEAR)
+    hole(p, 0, 0, M4_CLEAR)
     return p
 
 
@@ -378,8 +379,8 @@ def assembly():
     ax.set_xlabel("mm")
     ax.set_title(f"Side section through the coil axis (3 mm sheet). Each post layer added/removed moves h by {T:g} mm.", fontsize=8)
     screw_len = 2 * T + POST_LAYERS * T + T
-    ax.text(-PLATE / 2, -4, f"Corner fasteners: M3 nylon or brass, clamp length {screw_len:g} mm "
-            f"(M3 x {math.ceil((screw_len + 5) / 5) * 5:g} screw + nut, or threaded rod)", fontsize=7)
+    ax.text(-PLATE / 2, -4, f"Corner fasteners: M4 nylon or brass, clamp length {screw_len:g} mm "
+            f"(M4 x {math.ceil((screw_len + 5) / 5) * 5:g} screw + nut, or threaded rod)", fontsize=7)
     fig.tight_layout()
     fig.savefig(OUT / "rig-assembly.pdf", bbox_inches="tight")
     fig.savefig(OUT / "rig-assembly.png", dpi=200, bbox_inches="tight")

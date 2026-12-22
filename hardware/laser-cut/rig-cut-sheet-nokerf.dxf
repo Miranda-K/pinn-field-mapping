@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461390.8455787036
+2461397.9206712963
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461390.8455787036
+2461397.9206712963
   9
 $TDUUPDATE
  40
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{C70032CB-4439-46DD-A324-280F89EDB271}
+{A581C49A-44BB-4AFB-8814-A2F719EB04D7}
   9
 $VERSIONGUID
   2
-{F74E5E44-84A2-48D2-AC4A-749D713132FD}
+{B98F9106-7100-4E76-AC4D-E23311AB78FB}
   9
 $EXTNAMES
 290
@@ -5355,7 +5355,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -5375,7 +5375,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -5395,7 +5395,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -5415,7 +5415,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -23429,7 +23429,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -23449,7 +23449,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -23469,7 +23469,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -23489,7 +23489,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -30181,7 +30181,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -30201,7 +30201,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -30221,7 +30221,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -30241,7 +30241,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -31261,7 +31261,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -31337,7 +31337,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -31413,7 +31413,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -31489,7 +31489,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -31565,7 +31565,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -31641,7 +31641,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -31717,7 +31717,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -31793,7 +31793,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -31869,7 +31869,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -31945,7 +31945,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32021,7 +32021,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32097,7 +32097,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32173,7 +32173,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32249,7 +32249,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32325,7 +32325,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32401,7 +32401,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32477,7 +32477,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32553,7 +32553,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32629,7 +32629,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32705,7 +32705,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32781,7 +32781,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32857,7 +32857,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -32933,7 +32933,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -33009,7 +33009,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -33085,7 +33085,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -33161,7 +33161,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -33237,7 +33237,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -33313,7 +33313,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -33389,7 +33389,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -33465,7 +33465,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -33541,7 +33541,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 LWPOLYLINE
   5
@@ -33617,7 +33617,7 @@ AcDbCircle
  30
 0.0
  40
-1.7
+2.25
   0
 CIRCLE
   5
@@ -35735,7 +35735,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-15T20:17:38.289689+00:00
+1.4.5 @ 2026-12-22T22:05:46.530154+00:00
   0
 VISUALSTYLE
   5
@@ -36447,7 +36447,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-15T20:17:38.333370+00:00
+1.4.5 @ 2026-12-22T22:05:46.562511+00:00
   0
 ENDSEC
   0

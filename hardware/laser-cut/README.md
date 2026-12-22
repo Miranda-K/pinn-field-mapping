@@ -39,7 +39,7 @@ DXF is AutoCAD 2010 format, `$INSUNITS` = mm. Layers:
 ## Assembly
 
 1. Glue the bobbin: flange, core, core, flange (TOP flange last), using an M3 screw through the centre holes to keep them concentric. Wind ~100 turns of 26 AWG, leads out through the two small holes, then twist the leads together.
-2. Stack BASE, LOCATOR (bobbin's bottom flange drops into the hole), 8 posts per corner, TOP. Clamp with four M3 nylon or brass screws, ~40 mm, plus nuts (or M3 nylon threaded rod). Do not use steel.
+2. Stack BASE, LOCATOR (bobbin's bottom flange drops into the hole), 8 posts per corner, TOP. Clamp with four M4 nylon or brass screws, 40 mm, plus nuts (or M4 nylon threaded rod). The corner holes are Ø4.5. Do not use steel.
 3. Glue the two D-pegs together, push them through the puck's D-hole with the flats lined up, and glue. 3 mm sticks out below.
 4. Screw the breakout on top of the puck with the chip over the peg.
 
