@@ -33,19 +33,20 @@ DXF is AutoCAD 2010 format, `$INSUNITS` = mm. Layers:
 | Spacer post | 32 | 16 × 16, 8 per corner. Sets the sensor height. |
 | Bobbin flange | 2 | Ø50. The one marked TOP has two Ø1.2 holes for the coil leads. |
 | Bobbin core | 2 | Ø40 = coil inner diameter (2 cm radius). Two stacked give a 6 mm winding width. |
-| Sensor puck | 1 | Holds the MLX90393 breakout with 4 M2.5 nylon screws. |
-| D-peg | 4 | 2 glued under the puck (6 mm tall), 2 spares. |
+| Sensor puck | 1 | Holds the MLX90393 breakout with 4 M2.5 × 8 mm nylon screws + nuts. |
+| Puck riser | 1 | Glued under the puck. Its Ø6.5 holes clear the M2.5 nuts so the puck sits flat. |
+| D-peg | 6 | 3 glued under the puck (9 mm tall), 3 spares. |
 
 ## Assembly
 
 1. Glue the bobbin: flange, core, core, flange (TOP flange last), using an M3 screw through the centre holes to keep them concentric. Wind ~100 turns of 26 AWG, leads out through the two small holes, then twist the leads together.
 2. Stack BASE, LOCATOR (bobbin's bottom flange drops into the hole), 8 posts per corner, TOP. Clamp with four M4 nylon or brass screws, 40 mm, plus nuts (or M4 nylon threaded rod). The corner holes are Ø4.5. Do not use steel.
-3. Glue the two D-pegs together, push them through the puck's D-hole with the flats lined up, and glue. 3 mm sticks out below.
-4. Screw the breakout on top of the puck with the chip over the peg.
+3. Screw the breakout on top of the puck (chip over the D-hole) with 4 M2.5 × 8 mm nylon screws, nuts underneath.
+4. Glue the riser under the puck, outlines lined up, so the nuts sit in its big holes. Glue three D-pegs together, push them through both D-holes with the flats lined up, and glue. 3 mm sticks out below.
 
 The D-flat keys the puck, so the sensor axes point the same way in every hole. +X and +Y are marked on the template.
 
-**Sensor height:** with 3 mm sheet and 8 post layers, the chip sits about **29 mm** above the coil's mid-plane. Each post layer you add or leave out moves it by 3 mm, down to 3 layers (about 14 mm) before the top plate hits the bobbin. Acrylic is rarely exactly 3.00 mm, so measure the built stack with calipers and record the real h in the log. That's the number the simulation should use.
+**Sensor height:** with 3 mm sheet and 8 post layers, the chip sits about **32 mm** above the coil's mid-plane. Each post layer you add or leave out moves it by 3 mm, down to 3 layers (about 17 mm) before the top plate hits the bobbin. Acrylic is rarely exactly 3.00 mm, so measure the built stack with calipers and record the real h in the log. That's the number the simulation should use.
 
 ## Assumptions to check before cutting
 
