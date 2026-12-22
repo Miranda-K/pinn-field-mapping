@@ -34,7 +34,8 @@ KERF = 0.15             # laser kerf width; cut paths move out/in by KERF/2
 PLATE = 150.0           # square plate size (top, locator, base)
 PLATE_R = 4.0           # plate corner radius
 CORNER_HOLE_INSET = 8.0
-M3_CLEAR = 3.4          # clearance hole for M3 nylon/brass screw or rod
+M3_CLEAR = 3.4          # clearance hole for the M3 screw that aligns the bobbin
+M4_CLEAR = 4.5          # corner clearance hole for M4 nylon/brass screw or rod
 
 GRID_N = 11             # 11 x 11 = 121 points, centre hole sits on the coil axis
 PITCH = 10.0
@@ -55,6 +56,7 @@ PUCK_W, PUCK_H = 34.0, 26.0
 # the board centre. Measure your board and change these if they differ.
 SENSOR_HOLE_DX, SENSOR_HOLE_DY = 20.32, 12.7
 M25_CLEAR = 2.7
+M25_NUT_CLEAR = 6.5     # M2.5 nut is 5 mm across flats, ~5.8 across corners
 
 SHEET_W, SHEET_H = 480.0, 300.0
 GAP = 6.0
@@ -108,7 +110,7 @@ def corner_holes(part):
     c = PLATE / 2 - CORNER_HOLE_INSET
     for sx in (-1, 1):
         for sy in (-1, 1):
-            hole(part, sx * c, sy * c, M3_CLEAR)
+            hole(part, sx * c, sy * c, M4_CLEAR)
 
 
 # ------------------------------------------------------------------- parts
@@ -167,7 +169,7 @@ def base_plate():
 def post():
     p = Part("Spacer post")
     rrect(p, 0, 0, POST, POST, 2.0)
-    hole(p, 0, 0, M3_CLEAR)
+    hole(p, 0, 0, M4_CLEAR)
     return p
 
 
@@ -191,13 +193,16 @@ def core():
     return p
 
 
-def puck():
-    p = Part("Sensor puck")
+def puck(riser=False):
+    """Sensor puck. The riser goes underneath and has clearance holes so the
+    M2.5 nuts under the puck don't stop it sitting flat on the template."""
+    p = Part("Puck riser" if riser else "Sensor puck")
     rrect(p, 0, 0, PUCK_W, PUCK_H, 2.0)
     dshape(p, 0, 0, HOLE_D, D_FLAT, inner=True)  # peg goes through here
     for sx in (-1, 1):
         for sy in (-1, 1):
-            hole(p, sx * SENSOR_HOLE_DX / 2, sy * SENSOR_HOLE_DY / 2, M25_CLEAR)
+            hole(p, sx * SENSOR_HOLE_DX / 2, sy * SENSOR_HOLE_DY / 2,
+                 M25_NUT_CLEAR if riser else M25_CLEAR)
     return p
 
 
@@ -226,8 +231,9 @@ def layout():
     placed.append((flange(True), x, y_small)); x += (COIL_FLANGE_D + COIL_CORE_D) / 2 + GAP
     placed.append((core(), x, y_small)); x += COIL_CORE_D + GAP
     placed.append((core(), x, y_small)); x += COIL_CORE_D / 2 + GAP + PUCK_W / 2
-    placed.append((puck(), x, y_small)); x += PUCK_W / 2 + GAP + PEG_D / 2
-    for k in range(4):  # 2 per puck + 2 spares (they're tiny and easy to lose)
+    placed.append((puck(), x, y_small)); x += PUCK_W + GAP
+    placed.append((puck(riser=True), x, y_small)); x += PUCK_W / 2 + GAP + PEG_D / 2
+    for k in range(6):  # 3 per puck + 3 spares (they're tiny and easy to lose)
         placed.append((peg(), x + k * (PEG_D + 3), y_small))
     return placed
 
@@ -357,8 +363,10 @@ def assembly():
     ax.add_patch(Rectangle((-PLATE / 2, z_top), PLATE, T, **acr))
     ax.text(PLATE / 2 + 3, z_top + 1, "TOP (template)", fontsize=7)
     # puck, PCB, chip
-    pz = z_top + T
-    ax.add_patch(Rectangle((-PEG_D / 2, z_top), PEG_D, 2 * T, fc="#9fc7da", ec="#3c6e8f", lw=0.6))
+    ax.add_patch(Rectangle((-PUCK_W / 2, z_top + T), PUCK_W, T, fc="#e3f1f8", ec="#3c6e8f", lw=0.6))
+    ax.text(-PUCK_W / 2 - 22, z_top + T + 0.5, "riser", fontsize=6)
+    pz = z_top + 2 * T
+    ax.add_patch(Rectangle((-PEG_D / 2, z_top), PEG_D, 3 * T, fc="#9fc7da", ec="#3c6e8f", lw=0.6))
     ax.add_patch(Rectangle((-PUCK_W / 2, pz), PUCK_W, T, **acr))
     ax.add_patch(Rectangle((-12.7, pz + T), 25.4, 1.6, fc="#1f2a44", ec="k", lw=0.5))
     chip_z = pz + T + 1.6 + 0.5
@@ -378,8 +386,8 @@ def assembly():
     ax.set_xlabel("mm")
     ax.set_title(f"Side section through the coil axis (3 mm sheet). Each post layer added/removed moves h by {T:g} mm.", fontsize=8)
     screw_len = 2 * T + POST_LAYERS * T + T
-    ax.text(-PLATE / 2, -4, f"Corner fasteners: M3 nylon or brass, clamp length {screw_len:g} mm "
-            f"(M3 x {math.ceil((screw_len + 5) / 5) * 5:g} screw + nut, or threaded rod)", fontsize=7)
+    ax.text(-PLATE / 2, -4, f"Corner fasteners: M4 nylon or brass, clamp length {screw_len:g} mm "
+            f"(M4 x {math.ceil((screw_len + 5) / 5) * 5:g} screw + nut, or threaded rod)", fontsize=7)
     fig.tight_layout()
     fig.savefig(OUT / "rig-assembly.pdf", bbox_inches="tight")
     fig.savefig(OUT / "rig-assembly.png", dpi=200, bbox_inches="tight")
