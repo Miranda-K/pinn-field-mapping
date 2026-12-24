@@ -2,6 +2,26 @@
 
 Control K + V to view preview (VS code)
 
+
+## 2026-12-23: Drawing the rig board schematic in KiCad
+ 
+Started the rig board schematic (`hardware/rig-board/rig-board.kicad_sch`) and split it into blocks: power in, XIAO, sensor + current monitor, coil driver, relay, UI, thermistor.
+ 
+- Finished the power, XIAO, sensor + INA219 and coil driver blocks. Mistakes I fixed: INA219 pins shifted by one (no GND), using the op-amp's B half instead of A, and C3/C4 left unconnected. Also learned a symbol is just a box of pins (the XIAO's has all 25 pads) and the footprint is picked separately.
+- Simulated the coil driver in Falstad (`firmware/coil-driver-falstad.txt`). At 50% PWM it settles at 283 mA, close to the ~289 mA I expected, and changing the coil's resistance doesn't change the current.
+ 
+Next: lost the magnets :( so the bench-test jig waits until I find them. Meanwhile, finish the relay, UI and thermistor blocks, run ERC, then assign footprints.
+ 
+## 2026-12-22: Sensor working! Debugging I²C
+ 
+Got the MLX90393 reading X, Y, Z on the breadboard (`firmware/mlx90393_read/`). It took two fixes, written up in `docs/learning-notes.md`.
+ 
+- SCL on D5 was stuck at 0, so the bus timed out (code 5). Moving SCL to D3 fixed it: `Wire.begin(5, 4)`. I never found out why D5 is stuck.
+- The sensor answers at 0x18, not the 0x0C in Adafruit's examples, so it's now `begin_I2C(0x18)`. Wrote a diagnostic sketch and a scanner that tries every pin pair to find this.
+- Multimeter lessons: under 1 Ω means connected, OL means not. The ~19 kΩ between SDA and SCL is just the two pull-ups, not a short.
+ 
+Next: start the rig board schematic in KiCad.
+
 ## 2026-12-16: First circuit, soldering header pins & first sensor test
  
 Built the first test circuit on the breadboard: XIAO ESP32-S3 + MLX90393 breakout, wired with jumpers (VIN→3V3, GND→GND, SDA→D4, SCL→D5). The XIAO has no STEMMA QT port, so I used the header pins.
