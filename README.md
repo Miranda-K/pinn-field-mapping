@@ -56,6 +56,8 @@ Fusion devices like tokamaks and stellarators confine plasma with carefully shap
 
 A small hand-wound coil is the field source, and an MLX90393 3-axis Hall sensor measures the field on a plane above it. In Stage 2 the sensor is moved by hand between holes in a grid template. In Stage 3 a motorized XY gantry moves it, so the active-sampling loop can pick each next point and go there on its own.
 
+![Stage 2 Setup](docs/img/rig-assembly.png)
+
 ![System block diagram](docs/img/block-diagram.excalidraw.svg)
 
 *How the parts connect. Dashed = Stage 3 gantry.*
