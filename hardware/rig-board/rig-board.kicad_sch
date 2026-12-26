@@ -4757,145 +4757,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3.3V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3.3V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3.3V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3.3V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -5608,6 +5469,12 @@
 		(uuid "80a315fe-cecd-47dd-a9e7-9efdaafdbe57")
 	)
 	(junction
+		(at 146.05 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9761a6ce-6702-4777-b15c-efe14223212d")
+	)
+	(junction
 		(at 217.17 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5626,10 +5493,6 @@
 		(uuid "eb33eeab-ce1d-4a71-81df-284c5c274084")
 	)
 	(no_connect
-		(at 107.95 62.23)
-		(uuid "06bfc938-e825-40a2-bded-c3c70af4bcd9")
-	)
-	(no_connect
 		(at 36.83 35.56)
 		(uuid "146479d5-ac2d-4d39-92e1-bf18b62a2bff")
 	)
@@ -5640,10 +5503,6 @@
 	(no_connect
 		(at 130.81 78.74)
 		(uuid "2a5ba442-6de6-452b-b49f-9029c95e0f13")
-	)
-	(no_connect
-		(at 151.13 58.42)
-		(uuid "2d0cecd8-1536-4aaa-b6e9-40c30cb7f8ba")
 	)
 	(no_connect
 		(at 119.38 34.29)
@@ -5666,6 +5525,10 @@
 		(uuid "8b0aed92-4b6a-459f-ab70-9026543bda50")
 	)
 	(no_connect
+		(at 107.95 66.04)
+		(uuid "8ecc66e6-551a-48b6-a8bc-cdfaf7613970")
+	)
+	(no_connect
 		(at 142.24 34.29)
 		(uuid "90531c25-ff8a-4d1a-bfb9-20fe83dc23ab")
 	)
@@ -5676,6 +5539,10 @@
 	(no_connect
 		(at 138.43 34.29)
 		(uuid "a0f513ed-093a-44e0-a9c7-83c883097ad8")
+	)
+	(no_connect
+		(at 107.95 69.85)
+		(uuid "b8e652d2-47dd-4fb4-86c0-3ee7c3fd4f3d")
 	)
 	(no_connect
 		(at 127 34.29)
@@ -5901,7 +5768,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 54.61) (xy 153.67 54.61)
+			(xy 151.13 54.61) (xy 167.64 54.61)
 		)
 		(stroke
 			(width 0)
@@ -6131,6 +5998,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 27.94) (xy 245.11 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61b48643-00f9-4f05-88dd-1980e09fc0e9")
+	)
+	(wire
+		(pts
 			(xy 200.66 127) (xy 200.66 137.16)
 		)
 		(stroke
@@ -6168,6 +6045,16 @@
 			(type default)
 		)
 		(uuid "66ddb836-0708-4fd0-83aa-502bec44d5d2")
+	)
+	(wire
+		(pts
+			(xy 154.94 45.72) (xy 154.94 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "696cd935-d1ed-4227-9ded-87fe661c3def")
 	)
 	(wire
 		(pts
@@ -6228,16 +6115,6 @@
 			(type default)
 		)
 		(uuid "719c6906-f955-4c9b-9a79-e9e40763a04f")
-	)
-	(wire
-		(pts
-			(xy 153.67 58.42) (xy 166.37 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71cffcd1-f03f-493f-b748-8a582311f8b4")
 	)
 	(wire
 		(pts
@@ -6411,16 +6288,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 58.42) (xy 95.25 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99f9e528-85cb-4e1e-976a-749feb68220c")
-	)
-	(wire
-		(pts
 			(xy 29.21 179.07) (xy 26.67 179.07)
 		)
 		(stroke
@@ -6431,6 +6298,16 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 27.94) (xy 256.54 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e651d59-cd4d-4f44-8b69-1171dc360d0b")
+	)
+	(wire
+		(pts
 			(xy 217.17 59.69) (xy 217.17 45.72)
 		)
 		(stroke
@@ -6438,6 +6315,16 @@
 			(type default)
 		)
 		(uuid "9e723b2e-8b85-4738-b85c-6de3ccde6867")
+	)
+	(wire
+		(pts
+			(xy 95.25 62.23) (xy 107.95 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f892b01-aa5f-461d-a21f-5fb55f629fcf")
 	)
 	(wire
 		(pts
@@ -6521,23 +6408,23 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 54.61) (xy 153.67 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc45f5c4-6cec-46ef-9439-0837b48e44ab")
-	)
-	(wire
-		(pts
-			(xy 151.13 50.8) (xy 158.75 50.8)
+			(xy 154.94 45.72) (xy 160.02 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bd59bd6a-d5c2-4c29-a9e0-bec86250ba87")
+	)
+	(wire
+		(pts
+			(xy 146.05 100.33) (xy 146.05 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c25d1e8d-15aa-4d04-b962-bcf999a168a6")
 	)
 	(wire
 		(pts
@@ -6561,16 +6448,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 66.04) (xy 95.25 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cbe0a405-c636-4e7b-92e3-2bf8574edb5d")
-	)
-	(wire
-		(pts
 			(xy 226.06 45.72) (xy 228.6 45.72)
 		)
 		(stroke
@@ -6588,16 +6465,6 @@
 			(type default)
 		)
 		(uuid "d24dd5f3-9ab7-40a5-9a65-0fcd7740441e")
-	)
-	(wire
-		(pts
-			(xy 95.25 69.85) (xy 107.95 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2e2e018-a3fb-4b85-ba27-f7fc49701ccf")
 	)
 	(wire
 		(pts
@@ -6651,6 +6518,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 58.42) (xy 158.75 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daf2bdc7-cb1a-4878-a555-a58a9fda7d47")
+	)
+	(wire
+		(pts
 			(xy 228.6 45.72) (xy 232.41 45.72)
 		)
 		(stroke
@@ -6691,16 +6568,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 27.94) (xy 243.84 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df568fc4-406f-436b-b022-4b698cba706a")
-	)
-	(wire
-		(pts
 			(xy 214.63 156.21) (xy 222.25 156.21)
 		)
 		(stroke
@@ -6721,6 +6588,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 58.42) (xy 107.95 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8ed9dae-039a-446d-b538-15677c923a45")
+	)
+	(wire
+		(pts
 			(xy 124.46 129.54) (xy 130.81 129.54)
 		)
 		(stroke
@@ -6728,6 +6605,16 @@
 			(type default)
 		)
 		(uuid "e93bd6a1-e7c7-4a1c-8aaf-e621778d9294")
+	)
+	(wire
+		(pts
+			(xy 154.94 50.8) (xy 151.13 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec23b59d-b698-42a6-9be6-e0382aa9ad0a")
 	)
 	(wire
 		(pts
@@ -6860,7 +6747,7 @@
 		(uuid "220cbf60-6f69-40ae-bc9e-18f48e788be0")
 	)
 	(label "SDA"
-		(at 95.25 69.85 0)
+		(at 95.25 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7070,7 +6957,7 @@
 		(uuid "a1346d3f-52a9-4b6e-8acb-e27868d2a865")
 	)
 	(label "SCL"
-		(at 95.25 66.04 0)
+		(at 95.25 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7210,7 +7097,7 @@
 		(uuid "f9a28441-3fca-46e9-86ad-b689dfc65b6e")
 	)
 	(label "TEMP"
-		(at 95.25 58.42 0)
+		(at 158.75 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7250,7 +7137,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 223.52 29.718 90)
 			(hide yes)
 			(show_name no)
@@ -7330,7 +7217,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 222.25 47.498 90)
 			(hide yes)
 			(show_name no)
@@ -7566,7 +7453,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 111.76 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7880,7 +7767,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 140.97 166.878 90)
 			(hide yes)
 			(show_name no)
@@ -7962,7 +7849,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 35.56 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8119,7 +8006,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 76.2 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -8196,7 +8083,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
 			(at 217.17 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8374,7 +8261,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 31.75 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -8451,7 +8338,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D5.0mm"
 			(at 153.67 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8542,7 +8429,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 50.8 71.4248 0)
 			(hide yes)
 			(show_name no)
@@ -8700,7 +8587,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D5.0mm"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -8793,7 +8680,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 249.8852 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8953,7 +8840,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 52.07 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -9108,7 +8995,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 236.22 69.088 90)
 			(hide yes)
 			(show_name no)
@@ -9266,7 +9153,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 116.84 182.118 90)
 			(hide yes)
 			(show_name no)
@@ -9581,7 +9468,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D11.0mm_W5.0mm_P5.00mm"
 			(at 54.61 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -9662,7 +9549,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
 			(at 209.55 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9699,13 +9586,13 @@
 			(uuid "0d5a5569-4881-437f-937e-87b9e9b3c4e8")
 		)
 		(pin "4"
-			(uuid "1153e087-e6bf-4df7-aa4e-5cc3dfb98628")
+			(uuid "1153e087-e6bf-4df7-aa4e-5cc3dfb98629")
 		)
 		(pin "7"
-			(uuid "a01e86ac-1e7c-4b7a-aae2-f0f39562868d")
+			(uuid "a01e86ac-1e7c-4b7a-aae2-f0f39562868e")
 		)
 		(pin "8"
-			(uuid "21ae6b35-8990-4fd7-8514-aa117480af35")
+			(uuid "21ae6b35-8990-4fd7-8514-aa117480af36")
 		)
 		(pin "1"
 			(uuid "950fdea6-343e-477d-8a36-b6bce9da3de5")
@@ -9714,10 +9601,10 @@
 			(uuid "23b55782-a9b5-46a2-a980-53f17b1561ce")
 		)
 		(pin "6"
-			(uuid "927762ba-d23e-4342-a279-d0e4627587a2")
+			(uuid "927762ba-d23e-4342-a279-d0e4627587a3")
 		)
 		(pin "5"
-			(uuid "fe2b5b83-2f3a-43e0-bcb0-7403e091357e")
+			(uuid "fe2b5b83-2f3a-43e0-bcb0-7403e091357f")
 		)
 		(instances
 			(project "rig-board"
@@ -9730,7 +9617,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 243.84 27.94 0)
+		(at 256.54 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9741,7 +9628,7 @@
 		(fields_autoplaced yes)
 		(uuid "7ccd0783-d675-4be4-9616-e0f0cdde001c")
 		(property "Reference" "#PWR015"
-			(at 243.84 34.29 0)
+			(at 256.54 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9752,7 +9639,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 243.84 33.02 0)
+			(at 256.54 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9762,7 +9649,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 243.84 27.94 0)
+			(at 256.54 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9773,7 +9660,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 27.94 0)
+			(at 256.54 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9784,7 +9671,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 243.84 27.94 0)
+			(at 256.54 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10001,7 +9888,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 149.86 133.858 90)
 			(hide yes)
 			(show_name no)
@@ -10050,6 +9937,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 167.64 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "882cc0c5-b624-4bc0-ac1d-53c3ea57dd52")
+		(property "Reference" "#PWR038"
+			(at 167.64 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 167.386 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 167.64 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d806dbeb-b46c-4171-98a5-8b720740981f")
+		)
+		(instances
+			(project "rig-board"
+				(path "/e2b476d4-8f3f-4aca-b1c1-1e40c9adba50"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 102.87 113.03 180)
 		(unit 1)
@@ -10081,7 +10045,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
 			(at 102.87 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10136,84 +10100,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 121.92 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8a247b7b-cdfa-49c8-b8f3-522a45081b45")
-		(property "Reference" "#PWR08"
-			(at 121.92 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 121.92 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 121.92 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 121.92 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1224a514-7e64-44b1-9ebb-c8884011bcbf")
-		)
-		(instances
-			(project "rig-board"
-				(path "/e2b476d4-8f3f-4aca-b1c1-1e40c9adba50"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 60.96 137.16 0)
 		(unit 1)
@@ -10246,7 +10132,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 59.182 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -10326,7 +10212,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 196.85 53.848 90)
 			(hide yes)
 			(show_name no)
@@ -10558,7 +10444,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 206.502 130.81 90)
 			(hide yes)
 			(show_name no)
@@ -10640,7 +10526,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 198.882 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -10895,7 +10781,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 135.89 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11056,7 +10942,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 226.822 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -11370,7 +11256,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 57.15 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -11416,84 +11302,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 139.7 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a8bd5262-690f-4461-99aa-8db690dc915f")
-		(property "Reference" "#PWR09"
-			(at 139.7 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 139.7 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 139.7 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 139.7 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ec70610f-4f52-4105-ab30-0b4c7ae72b1d")
-		)
-		(instances
-			(project "rig-board"
-				(path "/e2b476d4-8f3f-4aca-b1c1-1e40c9adba50"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
 		(at 227.33 153.67 0)
 		(unit 1)
@@ -11527,7 +11335,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal"
 			(at 227.33 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -11762,7 +11570,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 237.49 29.718 90)
 			(hide yes)
 			(show_name no)
@@ -11811,6 +11619,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 139.7 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6e4e205-b209-4322-8900-3caf040ddfe3")
+		(property "Reference" "#PWR039"
+			(at 139.7 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 139.7 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 139.7 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ccb985fe-1c81-4fc0-b330-fa30269a3cd0")
+		)
+		(instances
+			(project "rig-board"
+				(path "/e2b476d4-8f3f-4aca-b1c1-1e40c9adba50"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 151.13 107.95 0)
 		(unit 1)
@@ -11844,7 +11729,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
 			(at 151.13 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -11936,7 +11821,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 149.86 128.778 90)
 			(hide yes)
 			(show_name no)
@@ -12440,7 +12325,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 207.01 60.6552 0)
 			(hide yes)
 			(show_name no)
@@ -12600,7 +12485,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 31.4452 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12649,8 +12534,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 166.37 58.42 0)
+		(lib_id "Device:R")
+		(at 248.92 27.94 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12658,11 +12543,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cc0f9bd2-1338-4a75-8f29-260fd9e4f537")
-		(property "Reference" "#PWR05"
-			(at 166.37 62.23 0)
-			(hide yes)
+		(uuid "cafe80a6-d4ae-43d7-81f3-7768bb989b55")
+		(property "Reference" "R5B1"
+			(at 248.92 22.098 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12671,8 +12554,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 166.37 53.34 0)
+		(property "Value" "0/1k"
+			(at 248.92 24.384 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12681,8 +12564,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 166.37 58.42 0)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 248.92 29.718 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12693,7 +12576,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 58.42 0)
+			(at 248.92 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12703,8 +12586,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 166.37 58.42 0)
+		(property "Description" "Resistor"
+			(at 248.92 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12715,12 +12598,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "b74eeb27-cf63-4bb4-8470-1df152393163")
+			(uuid "399d9450-e887-42a5-8b34-c9a4bc2c38b2")
+		)
+		(pin "2"
+			(uuid "06a0ea90-6a96-4449-a79f-d7762aef114e")
 		)
 		(instances
 			(project "rig-board"
 				(path "/e2b476d4-8f3f-4aca-b1c1-1e40c9adba50"
-					(reference "#PWR05")
+					(reference "R5B1")
 					(unit 1)
 				)
 			)
@@ -12728,7 +12614,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 158.75 50.8 0)
+		(at 160.02 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12739,7 +12625,7 @@
 		(fields_autoplaced yes)
 		(uuid "cd0ccb96-9dce-448c-bf2e-a38ac377beb8")
 		(property "Reference" "#PWR06"
-			(at 158.75 57.15 0)
+			(at 160.02 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12750,7 +12636,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 158.75 55.88 0)
+			(at 160.02 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12760,7 +12646,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 158.75 50.8 0)
+			(at 160.02 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12771,7 +12657,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 50.8 0)
+			(at 160.02 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12782,7 +12668,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 158.75 50.8 0)
+			(at 160.02 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12916,7 +12802,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 100.6348 127 0)
 			(hide yes)
 			(show_name no)
@@ -12998,7 +12884,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
 			(at 266.7 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -13035,13 +12921,13 @@
 			(uuid "cd7cb97a-717c-4ca9-865d-92f35ad270f1")
 		)
 		(pin "4"
-			(uuid "1153e087-e6bf-4df7-aa4e-5cc3dfb98628")
+			(uuid "1153e087-e6bf-4df7-aa4e-5cc3dfb9862a")
 		)
 		(pin "7"
-			(uuid "a01e86ac-1e7c-4b7a-aae2-f0f39562868d")
+			(uuid "a01e86ac-1e7c-4b7a-aae2-f0f39562868f")
 		)
 		(pin "8"
-			(uuid "21ae6b35-8990-4fd7-8514-aa117480af35")
+			(uuid "21ae6b35-8990-4fd7-8514-aa117480af37")
 		)
 		(pin "1"
 			(uuid "d2a9a2b8-7d36-44e1-bba7-fb8f3c9681da")
@@ -13050,16 +12936,94 @@
 			(uuid "cc0621ad-7023-4a2b-b14b-f338616b5a08")
 		)
 		(pin "6"
-			(uuid "927762ba-d23e-4342-a279-d0e4627587a2")
+			(uuid "927762ba-d23e-4342-a279-d0e4627587a4")
 		)
 		(pin "5"
-			(uuid "fe2b5b83-2f3a-43e0-bcb0-7403e091357e")
+			(uuid "fe2b5b83-2f3a-43e0-bcb0-7403e0913580")
 		)
 		(instances
 			(project "rig-board"
 				(path "/e2b476d4-8f3f-4aca-b1c1-1e40c9adba50"
 					(reference "U1")
 					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 146.05 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8841e8f-2659-402b-9c87-e30605d3100f")
+		(property "Reference" "#FLG03"
+			(at 146.05 98.425 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 146.05 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 146.05 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e81d5f29-e039-49fa-ac43-84095a320536")
+		)
+		(instances
+			(project "rig-board"
+				(path "/e2b476d4-8f3f-4aca-b1c1-1e40c9adba50"
+					(reference "#FLG03")
+					(unit 1)
 				)
 			)
 		)
@@ -13220,6 +13184,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 121.92 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e53e773b-2abc-46f2-84cc-223b5026a003")
+		(property "Reference" "#PWR037"
+			(at 121.92 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 121.92 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 121.92 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a61eab1-6637-47c2-893a-13fbe0e997af")
+		)
+		(instances
+			(project "rig-board"
+				(path "/e2b476d4-8f3f-4aca-b1c1-1e40c9adba50"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 38.1 111.76 0)
 		(unit 1)
@@ -13253,7 +13294,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
 			(at 38.1 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -13413,7 +13454,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal"
 			(at 258.572 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -13573,7 +13614,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 191.4652 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -13655,7 +13696,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 72.39 175.26 0)
 			(hide yes)
 			(show_name no)
