@@ -1,7 +1,8 @@
 """Noise statistics from a static magnetometer recording (sensor not moving).
 
 Usage: python scripts/analyze_static_noise.py measurements/<file>.csv
-Input columns are x_uT, y_uT, z_uT; lines starting with # are metadata.
+Input columns are x_uT, y_uT, z_uT, with an optional t_ms column first.
+Lines starting with # are metadata.
 """
 
 import argparse
@@ -13,11 +14,15 @@ AXES = ("X", "Y", "Z")
 BLOCK_SIZES = (5, 10, 20, 50, 100)
 
 
-def load_readings(path: Path) -> np.ndarray:
-    """Return readings in microtesla, shape (n_readings, 3)."""
+def load_readings(path: Path) -> tuple[np.ndarray | None, np.ndarray]:
+    """Return (times in seconds or None, readings in microtesla, shape (n, 3))."""
     rows = [line for line in path.read_text(encoding="utf-8").splitlines()
             if line and not line.startswith("#")]
-    return np.loadtxt(rows[1:], delimiter=",")  # rows[0] is the column names
+    columns = rows[0].split(",")
+    data = np.loadtxt(rows[1:], delimiter=",")
+    b_uT = data[:, [columns.index(name) for name in ("x_uT", "y_uT", "z_uT")]]
+    t_s = data[:, columns.index("t_ms")] / 1000 if "t_ms" in columns else None
+    return t_s, b_uT
 
 
 def block_mean_std(b_uT: np.ndarray, size: int) -> np.ndarray:
@@ -30,7 +35,7 @@ def block_mean_std(b_uT: np.ndarray, size: int) -> np.ndarray:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("csv", type=Path)
-    b_uT = load_readings(parser.parse_args().csv)
+    t_s, b_uT = load_readings(parser.parse_args().csv)
 
     n = len(b_uT)
     mean_uT = b_uT.mean(axis=0)
@@ -38,8 +43,11 @@ def main() -> None:
     # Slope of a straight-line fit times the run length = total drift.
     drift_uT = np.polyfit(np.arange(n), b_uT, 1)[0] * n
 
-    print(f"{n} readings, |mean B| = {np.linalg.norm(mean_uT):.1f} uT\n")
-    print("axis  mean_uT  sigma_uT  drift_uT")
+    print(f"{n} readings, |mean B| = {np.linalg.norm(mean_uT):.1f} uT")
+    if t_s is not None:
+        duration_s = t_s[-1] - t_s[0]
+        print(f"{duration_s:.0f} s long, {1000 * duration_s / (n - 1):.0f} ms per reading")
+    print("\naxis  mean_uT  sigma_uT  drift_uT")
     for axis, m, s, d in zip(AXES, mean_uT, sigma_uT, drift_uT):
         print(f"{axis:>4}  {m:7.2f}  {s:8.3f}  {d:+8.2f}")
 

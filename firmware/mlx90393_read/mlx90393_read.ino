@@ -1,5 +1,5 @@
-// Reads the MLX90393 magnetometer and prints X, Y, Z in microtesla every 0.2 s
-// at 115200 baud. Wiring: VIN -> 3V3, GND -> GND, SDA -> D4, SCL -> D3.
+// Reads the MLX90393 magnetometer and prints CSV rows (time in ms, then X, Y, Z in
+// microtesla) at 115200 baud, waiting 0.2 s between reads. Wiring: VIN -> 3V3, GND -> GND, SDA -> D4, SCL -> D3.
 // I2C address 0x18 (this board's chip version). Don't use D5: it reads stuck low.
 
 
@@ -21,12 +21,15 @@ void setup() {
   sensor.setGain(MLX90393_GAIN_1X);
   sensor.setOversampling(MLX90393_OSR_3);
   sensor.setFilter(MLX90393_FILTER_5);
+  Serial.println("t_ms,x_uT,y_uT,z_uT");
 }
 
 void loop() {
   float x, y, z;
+  unsigned long t_ms = millis();          // time since boot, taken just before the read
   if (sensor.readData(&x, &y, &z)) {
-    Serial.printf("X %.1f  Y %.1f  Z %.1f  uT\n", x, y, z);
+    // 2 decimals: the sensor's steps are ~0.15 uT (X, Y), so 1 decimal rounds too coarsely
+    Serial.printf("%lu,%.2f,%.2f,%.2f\n", t_ms, x, y, z);
   }
   delay(200);
 }

@@ -3,6 +3,16 @@
 Control K + V to view preview (VS code)
 
 
+## 2026-12-26: Measured the sensor's noise
+
+Recorded 1,820 readings with the sensor sitting still on the breadboard (`measurements/2026-12-26_mlx90393_static_noise.csv`) and wrote `scripts/analyze_static_noise.py` to get the stats.
+
+- Jitter per reading (sigma): X 0.45, Y 0.47, Z 0.67 µT. Z is noisier, so each axis gets its own sigma instead of the 1 µT placeholder.
+- Averaging helps less than expected: 100 readings gets Z to 0.14 µT, not the ideal 0.07. Z also drifted about 0.4 µT over the run.
+- The laptop was close by, so these numbers are only for this setup.
+
+Next: redo the recording farther from the laptop w/ timestamps, then put the sigmas into the noise model.
+
 ## 2026-12-23: Drawing the rig board schematic in KiCad
  
 Started the rig board schematic (`hardware/rig-board/rig-board.kicad_sch`) and split it into blocks: power in, XIAO, sensor + current monitor, coil driver, relay, UI, thermistor.
