@@ -56,6 +56,8 @@ def main() -> None:
     print("\nStd dev after averaging N readings, measured (ideal), uT")
     print("   N" + "".join(f"{axis:>16}" for axis in AXES))
     for size in BLOCK_SIZES:
+        if n // size < 2:  # a std dev needs at least two blocks
+            continue
         measured = block_mean_std(b_uT, size)
         ideal = sigma_uT / np.sqrt(size)
         cells = (f"{f'{a:.3f} ({i:.3f})':>16}" for a, i in zip(measured, ideal))

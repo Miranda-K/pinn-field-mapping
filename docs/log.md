@@ -3,15 +3,15 @@
 Control K + V to view preview (VS code)
 
 
-## 2026-12-26: Measured the sensor's noise
+## 2026-12-26: Measured the sensor's noise & started the noise model
 
-Recorded 1,820 readings with the sensor sitting still on the breadboard (`measurements/2026-12-26_mlx90393_static_noise.csv`) and wrote `scripts/analyze_static_noise.py` to get the stats.
+Recorded the sensor sitting still near the laptop, ~1 m away, ~50 cm away and flipped (`measurements/`), got the stats w/ `scripts/analyze_static_noise.py`, then wrote the noise model (`src/pinnfield/noise.py`).
 
-- Jitter per reading (sigma): X 0.45, Y 0.47, Z 0.67 µT. Z is noisier, so each axis gets its own sigma instead of the 1 µT placeholder.
-- Averaging helps less than expected: 100 readings gets Z to 0.14 µT, not the ideal 0.07. Z also drifted about 0.4 µT over the run.
-- The laptop was close by, so these numbers are only for this setup.
+- Jitter per reading (sigma) is about 0.45 µT on X and Y, 0.67 on Z, and basically the same near the laptop and 1 m away. These replace the 1 µT placeholder. Averaging 100 readings only gets Z to 0.11-0.14 µT, not the ideal 0.07, because of slow drift.
+- Flipping the board changed the total field a lot, so the sensor has a big offset of its own (±I cancels it). It also kept drifting after I touched it, so on the rig I should let it settle before reading.
+- The noise model moves the probe first, then computes the field, then adds jitter. Position error is still a guess until I measure it.
 
-Next: redo the recording farther from the laptop w/ timestamps, then put the sigmas into the noise model.
+Next: pick a realistic position error, then the GP baseline.
 
 ## 2026-12-23: Drawing the rig board schematic in KiCad
  
