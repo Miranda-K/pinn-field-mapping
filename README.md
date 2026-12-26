@@ -2,7 +2,7 @@
 
 ![Planned Setup](docs/img/cover-render-v2.png)
 
-> **Status: Stage 1 (simulation) in progress.** Nothing below has been measured yet. Every result marked **TBD** will be filled in from real runs, with the config and seed that produced it.
+> **Status: Stage 1 (simulation) in progress.** No model results yet. Every result marked **TBD** will be filled in from real runs, with the config and seed that produced it.
 
 ---
 
@@ -70,6 +70,12 @@ Two details matter for clean data:
 
 - **Background cancellation.** At each point the sensor reads with the coil current forward (+I) and reversed (−I). The coil's field flips sign but Earth's field and any field from the rig don't, so (B₊ − B₋) / 2 is the coil field alone.
 - **Keeping the rig out of the measurement.** The sensor sits on a long non-magnetic arm, away from the stepper motors and steel parts, and the motors are switched off during each reading.
+
+**First sensor check.** Before building the rig, I moved a small magnet away from the sensor and subtracted the background. The field should fall off as 1/r³ far from a small magnet, and the measured slope from 40 to 100 mm is -3.09, close to the expected -3.
+
+![Measured Bz vs. distance from a small magnet, with a 1/r³ line](docs/img/bz-vs-distance.svg)
+
+*Breadboard test, one run. Data: [`measurements/2026-12-26-first-sensor-test.csv`](measurements/2026-12-26-first-sensor-test.csv).*
 
 Parts and prices are in [`hardware/parts-list.md`](hardware/parts-list.md).
 

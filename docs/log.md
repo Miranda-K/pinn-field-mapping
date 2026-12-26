@@ -3,15 +3,17 @@
 Control K + V to view preview (VS code)
 
 
-## 2026-12-26: Measured the sensor's noise & started the noise model
+## 2026-12-26: First magnet test, sensor noise & noise model
 
-Recorded the sensor sitting still near the laptop, ~1 m away, ~50 cm away and flipped (`measurements/`), got the stats w/ `scripts/analyze_static_noise.py`, then wrote the noise model (`src/pinnfield/noise.py`).
+Recorded the sensor sitting still near the laptop, ~1 m away, ~50 cm away and flipped (`measurements/`), got the stats w/ `scripts/analyze_static_noise.py`, then wrote the noise model (`src/pinnfield/noise.py`). Also ran the first real sensor test: moved a magnet from 30 to 140 mm away along +X, averaging 64 readings per point (`firmware/mlx90393_test_magnets/`, data in `measurements/2026-12-26-first-sensor-test.csv`).
 
 - Jitter per reading (sigma) is about 0.45 µT on X and Y, 0.67 on Z, and basically the same near the laptop and 1 m away. These replace the 1 µT placeholder. Averaging 100 readings only gets Z to 0.11-0.14 µT, not the ideal 0.07, because of slow drift.
 - Flipping the board changed the total field a lot, so the sensor has a big offset of its own (±I cancels it). It also kept drifting after I touched it, so on the rig I should let it settle before reading.
-- The noise model moves the probe first, then computes the field, then adds jitter. Position error is still a guess until I measure it.
+- The magnet's field drops off like 1/r³, as it should for a small magnet: the fitted slope is -3.09 from 40 to 100 mm (theory is -3). At 30 mm it reads below the line, and past ~120 mm the signal is too small to trust.
 
-Next: pick a realistic position error, then the GP baseline.
+![Bz vs. distance from the magnet](img/bz-vs-distance.svg)
+
+Next: pick a realistic position error for the noise model (still a guess), then the GP baseline.
 
 ## 2026-12-23: Drawing the rig board schematic in KiCad
  
