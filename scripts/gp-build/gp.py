@@ -13,7 +13,10 @@ NOISE_STDS = (0.01, 0.02, 0.03, 0.05, 0.1)  # as a fraction of the RMS field
 
 def rbf_kernel(a_m: np.ndarray, b_m: np.ndarray, length_scale_m: float) -> np.ndarray:
     """Similarity of every point in a (m, 3) to every point in b (n, 3), shape (m, n)."""
-    raise NotImplementedError  # Step 1
+    #d = a_m[:, None, :] - b_m[None, :, :]
+    #distance_sq = np.sum(d**2, axis=2)
+    score = np.exp(-0.5 * np.sum((a_m[:, None, :] - b_m[None, :, :]) ** 2, axis=2) / length_scale_m**2)
+    return score
 
 
 def gp_mean(K_train: np.ndarray, K_cross: np.ndarray, y: np.ndarray, noise_var: float) -> np.ndarray:
