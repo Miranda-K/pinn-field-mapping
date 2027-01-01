@@ -2,6 +2,15 @@
 
 Control K + V to view preview (VS code)
 
+## 2027-01-01: Laid out the rig board & ordered it from JLCPCB
+
+Placed and routed the rig board in KiCad (`hardware/rig-board/rig-board.kicad_pcb`), got DRC to 0 errors and ordered 5 boards from JLCPCB (2 layers, purple).
+
+- Placement: drew a 10 × 19 mm box to check Q1's heatsink fits, turned J1/J2 so their cables come in from the edge, and moved parts next to what they work with (C5 by the op-amp, Q2 + R10 by the relay, J5 to the edge).
+- Routing: coil wires are 1 mm using a Power net class. They stayed thin at first because KiCad puts a `/` in front of label nets (`/COIL_SINK`). Added a GND fill on the bottom layer, plus a via for J2's surface-mount GND pad.
+- Last fixes: Q2's pins were too close for the Power clearance (switched to the wide TO-92 footprint), and my first upload showed "0 layers" because the gerbers weren't in the zip.
+
+Next: buy magnet wire, magnets and 4.7k resistors while it ships, then check +5V polarity with a multimeter before fitting the XIAO and op-amp.
 
 ## 2026-12-26: First magnet test, sensor noise & noise model
 
@@ -14,6 +23,17 @@ Recorded the sensor sitting still near the laptop, ~1 m away, ~50 cm away and fl
 ![Bz vs. distance from the magnet](img/bz-vs-distance.svg)
 
 Next: pick a realistic position error for the noise model (still a guess), then the GP baseline.
+
+
+## 2026-12-25: Finished the schematic, footprints & checked my parts
+ 
+Finished the relay, UI and thermistor blocks, ERC came back clean, and I assigned a footprint to every part. Also checked my DigiKey packing slip against the parts list.
+ 
+- Changed the pin map: SCL moved from D5 to D3 (D5 read stuck low on the breadboard), SDA stays on D4, thermistor on D10.
+- The order had no 4.7k resistors and my kit only has 220, 1k and 10k, so I added R5B in series with R5. If I find 4.7k parts, R5B is a wire link; if not, R4 = 10k and R5B = 1k (about 0.55 A max).
+- Checked footprints against datasheets (R3's body size, capacitor lead spacing, fuse spacing, the 12 mm button, the Phoenix 5.0 mm coil terminal).
+ 
+Next: PCB layout.
 
 ## 2026-12-23: Drawing the rig board schematic in KiCad
  
